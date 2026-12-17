@@ -5,7 +5,7 @@ streamlit==1.54.0
 streamlit-option-menu
 pandas==2.2.2
 plotly==5.22.0
-numpy==1.26.4
+numpy>=2.0,<3
 statsmodels
 
 # Persistence (db.py). SQLAlchemy speaks both SQLite (local default) and
